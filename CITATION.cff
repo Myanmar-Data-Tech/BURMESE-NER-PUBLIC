@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use the resources in this repository, please cite our associated ACM publication."
+title: "MMDT Burmese NER: Named Entity Lexicons and Annotation Guidelines"
+type: dataset
+authors:
+  - family-names: Thida
+    given-names: Myo
+    orcid: "https://orcid.org/0000-0002-5259-4010"
+  - family-names: Thet
+    given-names: Nu Wai
+  - family-names: Thwe
+    given-names: Khine Zar
+  - family-names: Lwin
+    given-names: Thein Kyaw
+license: CC-BY-NC-4.0
+abstract: "Extracted Burmese named entity lexicons organized into six entity types (PER, ORG, LOC, DATE, TIME, and NUM), together with annotation guidelines, released to support academic research and the development of Myanmar language technologies."
+keywords:
+  - Low-Resource Languages
+  - Named Entity Recognition
+  - Burmese
+  - Myanmar Language
+  - Named Entity Lexicons
+  - Annotation Guidelines
+  - Multilingual Transformers
+preferred-citation:
+  type: article
+  title: "Burmese Named Entity Recognition: Annotated Corpus and Multilingual Transformer Benchmark"
+  authors:
+    - family-names: Thida
+      given-names: Myo
+      orcid: "https://orcid.org/0000-0002-5259-4010"
+    - family-names: Thet
+      given-names: Nu Wai
+    - family-names: Thwe
+      given-names: Khine Zar
+    - family-names: Lwin
+      given-names: Thein Kyaw
+  journal: "ACM Transactions on Asian and Low-Resource Language Information Processing"
+  year: 2026
+  month: 12
+  doi: "10.1145/3874836"
+  issn: "2375-4699"
+  publisher:
+    name: "Association for Computing Machinery"
+  url: "https://doi.org/10.1145/3874836"
