@@ -13,6 +13,12 @@ This repository contains the publicly released research resources associated wit
   - NUM – Number
 - Named entity annotation guidelines
 
+## Data Quality and Limitations
+
+The lexicons were extracted from the manually annotated v3.1 training, validation, and test splits. Each nonblank line represents one entity span occurrence, including repeated mentions.
+
+A small number of entries were corrected or removed during preparation for public release, resulting in minor differences from the token counts reported in Table 7 of the published paper. Occasional typographical errors, incomplete spans, or inconsistent entity labels may remain.
+
 ## License
 
 The released resources are licensed under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license to support academic research and the development of Myanmar language technologies.
