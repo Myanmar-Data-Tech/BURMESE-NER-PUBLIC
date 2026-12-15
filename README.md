@@ -19,6 +19,9 @@ The lexicons were extracted from the manually annotated v3.1 training, validatio
 
 A small number of entries were corrected or removed during preparation for public release, resulting in minor differences from the token counts reported in Table 7 of the published paper. Occasional typographical errors, incomplete spans, or inconsistent entity labels may remain.
 
+For detailed lexicon statistics, file format, and data quality
+limitations, see [Lexicon Statistics](lexicons/STATISTICS.md).
+
 ## License
 
 The released resources are licensed under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license to support academic research and the development of Myanmar language technologies.
