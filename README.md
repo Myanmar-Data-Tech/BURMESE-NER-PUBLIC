@@ -20,7 +20,7 @@ The lexicons were extracted from the manually annotated v3.1 training, validatio
 A small number of entries were corrected or removed during preparation for public release, resulting in minor differences from the token counts reported in Table 7 of the published paper. Occasional typographical errors, incomplete spans, or inconsistent entity labels may remain.
 
 For detailed lexicon statistics, file format, and data quality
-limitations, see [Lexicon Statistics](lexicons/STATISTICS.md).
+limitations, see [Lexicon Statistics](lexicons/01_STATISTICS.md).
 
 ## License
 
