@@ -12,6 +12,7 @@ This repository contains the publicly released research resources associated wit
   - TIME – Time
   - NUM – Number
 - Named entity annotation guidelines
+- [FAQ.md](FAQ.md)
 
 ## Data Quality and Limitations
 
