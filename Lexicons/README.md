@@ -12,11 +12,6 @@ These UTF-8 lexicons were extracted from the annotated entity spans in the v3.1 
 | [NUM.txt](NUM.txt) | NUM | 24,699 | 47,960 | 47,969 |
 | **Total** | | **157,163** | **361,541** | **361,364** |
 
-## Annotation quality
-
-Multiple annotators labeled the v3.1 corpus manually. We corrected or removed a small number of entries during review of the public lexicons. Occasional typographical errors, incomplete spans, or inconsistent entity labels may remain.
-
-
 ## Table 7 verification
 
 The v3.1 corpus counts below match ACM Table 7 for all three splits. Each entity type's corpus count includes every token tagged `B-` or `I-` for that type.
@@ -42,3 +37,28 @@ python -m utils.extract_v31_lexicons --output-dir lexicons_raw
 ```
 
 This command exports the corpus annotations before manual lexicon cleanup. The script reads `ner_train_v3.1.conll`, `ner_val_v3.1.conll`, and `ner_test_v3.1.conll`. It looks for the complete set in `data/annotated_data/` first and then in `data/`. In the source workspace, the files are in `data/`. Use `--data-dir` to specify another input directory.
+
+---
+
+## Data Quality and Known Limitations
+
+### Annotation Quality
+
+Multiple annotators labeled the v3.1 corpus manually. We corrected or removed a small number of entries during the review of the public lexicons. Occasional typographical errors, incomplete entity spans, or inconsistent entity labels may remain.
+
+### Unicode and Zawgyi Encoding
+
+The lexicons are derived from **real-world** Burmese textual data. Due to the coexistence of Unicode and legacy Zawgyi encoding in Myanmar's digital content, some entries may contain Zawgyi-encoded text, mixed Unicode–Zawgyi sequences, or inconsistent character ordering.
+
+Although the lexicon files are stored in UTF-8, this **does not guarantee** that all entries conform to standard Myanmar Unicode encoding conventions.
+
+Users are encouraged to perform encoding detection, conversion, and text normalization as appropriate for their downstream applications.
+
+### Community Contributions
+
+We welcome community contributions to improve the quality of these lexicons. Users who identify encoding inconsistencies, typographical errors, incorrect entity labels, or other data quality issues are encouraged to submit an issue or pull request.
+
+All proposed changes will be reviewed by the repository maintainers before being incorporated into the public lexicons.
+
+
+
