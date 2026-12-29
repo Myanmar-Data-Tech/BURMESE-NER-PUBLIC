@@ -48,11 +48,5 @@ Lexicon entries represent entity occurrences extracted from their original sente
 
 For detailed explanations, illustrative examples, and recommendations for downstream applications, see [Data Quality and Known Limitations](DATA_QUALITY.md).
 
-### Community Contributions
-
-We welcome community contributions to improve the quality of these lexicons. Users who identify encoding inconsistencies, typographical errors, incorrect entity labels, or other data quality issues are encouraged to submit an issue or pull request.
-
-All proposed changes will be reviewed by the repository maintainers before being incorporated into the public lexicons.
-
 
 
