@@ -99,6 +99,6 @@ When using these lexicons for research or application development, users are enc
 
 We welcome contributions from researchers, developers, and the Burmese NLP community to improve the quality of these resources.
 
-Please refer to our [Contribution Guidelines](../CONTRIBUTING.md) and use the provided issue [template](../PULL_REQUEST_TEMPLATE.md) when reporting data quality issues or proposing corrections.
+Please refer to our [Contribution Guidelines](../CONTRIBUTIONS.md) and use the provided issue [template](../PULL_REQUEST_TEMPLATE.md) when reporting data quality issues or proposing corrections.
 
 All proposed changes will be reviewed by the repository maintainers before being incorporated into future releases.
