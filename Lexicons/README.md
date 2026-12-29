@@ -42,17 +42,11 @@ This command exports the corpus annotations before manual lexicon cleanup. The s
 
 ## Data Quality and Known Limitations
 
-### Annotation Quality
+The lexicons were extracted from manually annotated entity spans in the v3.1 corpus, which contains **real-world** Burmese textual data. As a result, spelling errors, visually similar character substitutions, encoding inconsistencies, and context-dependent entity annotations may remain.
 
-Multiple annotators labeled the v3.1 corpus manually. We corrected or removed a small number of entries during the review of the public lexicons. Occasional typographical errors, incomplete entity spans, or inconsistent entity labels may remain.
+Lexicon entries represent entity occurrences extracted from their original sentence contexts rather than independently validated dictionary entries. Consequently, some entries may appear ambiguous or unexpected when viewed in isolation.
 
-### Unicode and Zawgyi Encoding
-
-The lexicons are derived from **real-world** Burmese textual data. Due to the coexistence of Unicode and legacy Zawgyi encoding in Myanmar's digital content, some entries may contain Zawgyi-encoded text, mixed Unicode–Zawgyi sequences, or inconsistent character ordering.
-
-Although the lexicon files are stored in UTF-8, this **does not guarantee** that all entries conform to standard Myanmar Unicode encoding conventions.
-
-Users are encouraged to perform encoding detection, conversion, and text normalization as appropriate for their downstream applications.
+For detailed explanations, illustrative examples, and recommendations for downstream applications, see [Data Quality and Known Limitations](DATA_QUALITY.md).
 
 ### Community Contributions
 
