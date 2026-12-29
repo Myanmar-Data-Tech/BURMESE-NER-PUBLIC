@@ -4,23 +4,22 @@ These UTF-8 lexicons were extracted from the annotated entity spans in the v3.1 
 
 | File | CoNLL label | Entity span occurrences | Lexicon tokens | Table 7 tokens across splits |
 | --- | --- | ---: | ---: | ---: |
-| [PERSON.txt](PERSON.txt) | PER | 21,058 | 67,831 | 67,841 |
+| [PERSON.txt](PERSON.txt) | PER | 20,979 | 67,921 | 67,841 |
 | [DATE.txt](DATE.txt) | DATE | 15,110 | 33,500 | 33,500 |
-| [ORG.txt](ORG.txt) | ORG | 38,456 | 92,810 | 92,810 |
-| [LOCATION.txt](LOCATION.txt) | LOC | 49,893 | 101,370 | 101,380 |
+| [ORG.txt](ORG.txt) | ORG | 38,407 | 92,900 | 92,810 |
+| [LOCATION.txt](LOCATION.txt) | LOC | 49,863 | 101,397 | 101,380 |
 | [TIME.txt](TIME.txt) | TIME | 8,105 | 17,863 | 17,864 |
-| [NUM.txt](NUM.txt) | NUM | 24,702 | 47,954 | 47,969 |
-| **Total** | | **157,324** | **361,328** | **361,364** |
+| [NUM.txt](NUM.txt) | NUM | 24,699 | 47,960 | 47,969 |
+| **Total** | | **157,163** | **361,541** | **361,364** |
 
 ## Annotation quality
 
 Multiple annotators labeled the v3.1 corpus manually. We corrected or removed a small number of entries during review of the public lexicons. Occasional typographical errors, incomplete spans, or inconsistent entity labels may remain.
 
-The corpus extractor follows the project's BIO convention. An `I-` tag opens a span when the preceding tag in the sentence is neither `B-` nor `I-` of the same type. This occurred 3,371 times in train, 333 times in validation, and 400 times in test.
 
 ## Table 7 verification
 
-The v3.1 corpus counts below match ACM Table 7 for all three splits. Each entity type's corpus count includes every token tagged `B-` or `I-` for that type. The public lexicons contain 36 fewer tokens than the corpus entity total following manual cleanup.
+The v3.1 corpus counts below match ACM Table 7 for all three splits. Each entity type's corpus count includes every token tagged `B-` or `I-` for that type.
 
 | Label | Train | Validation | Test |
 | --- | ---: | ---: | ---: |
